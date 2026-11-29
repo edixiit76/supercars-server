@@ -1,0 +1,4 @@
+SUPER CARS DELUXE v0.1
+Offline: open index.html in a browser (keep engine.js beside it).
+Online: upload all files to a new GitHub repository. Create a Render Node web service, build command npm install, start command npm start. Open the resulting HTTPS site, enter a name and shared room code, and click Join / create room. Server URL can be blank when using that site. Alternatively upload index.html and engine.js to IONOS and enter the Render wss:// hostname in the server field. Share the same room code with friends. Codes are not password authentication. Joining an active race takes over a CPU car; after all human players finish, the next race begins after ten seconds. No lobby or manual online restart yet.
+Prototype: original vector graphics, one circuit, simple waypoint AI, basic collision physics, no sound or upgrades. Render deployment and browser multiplayer have not been tested.
